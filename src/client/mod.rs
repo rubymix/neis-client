@@ -315,7 +315,7 @@ impl NeisClient {
         self.request("mealServiceDietInfo", params).await
     }
 
-    pub async fn request<P, T>(&self, resouce: &str, params: P) -> Result<Vec<T>, Error>
+    pub async fn request<P, T>(&self, resource: &str, params: P) -> Result<Vec<T>, Error>
     where
         P: ToQueryString,
         T: ExtractFromResponse,
@@ -331,7 +331,7 @@ impl NeisClient {
             );
             let url = format!(
                 "https://open.neis.go.kr/hub/{}?{}&{}",
-                resouce,
+                resource,
                 common_params,
                 params.to_query_string()
             );
@@ -352,7 +352,7 @@ impl NeisClient {
                 if total > page * page_size {
                     page += 1;
                 } else {
-                    break; // while loop
+                    break;
                 }
             } else {
                 return Err(Error::new_unknown(&format!("status: {}", status)));
