@@ -1,4 +1,4 @@
-#![allow(non_snake_case)]
+#![expect(non_snake_case)]
 use super::ToQueryString;
 use super::deserialize_i32_from_f64;
 use form_urlencoded::Serializer;

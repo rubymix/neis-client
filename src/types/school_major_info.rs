@@ -1,4 +1,4 @@
-#![allow(non_snake_case)]
+#![expect(non_snake_case)]
 use super::ToQueryString;
 use form_urlencoded::Serializer;
 use serde::{Deserialize, Serialize};

@@ -1,6 +1,6 @@
-#![allow(dead_code)]
-#![allow(non_camel_case_types)]
-#![allow(non_snake_case)]
+#![expect(dead_code)]
+#![expect(non_camel_case_types)]
+#![expect(non_snake_case)]
 use crate::types::{
     ClassInfoItem, ClassRoomInfoItem, ElsTimetableItem, HisTimetableItem, MealServiceItem,
     MisTimetableItem, SchoolAflcoInfoItem, SchoolInfoItem, SchoolMajorInfoItem, SchoolScheduleItem,
